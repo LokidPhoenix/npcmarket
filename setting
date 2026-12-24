@@ -1,0 +1,43 @@
+{
+  "Settings": {
+    "ArmorMerchant": {
+      "MarketDisabled": false,
+      "RestockOnSale": true,
+      "PriceMultiplier": 3.0,
+      "ItemsToSell": 0,
+      "MinPricePerItem": 0,
+      "MaxPricePerItem": 0,
+      "ExcludedItems": []
+    },
+    "WeaponMerchant": {
+      "MarketDisabled": false,
+      "RestockOnSale": true,
+      "PriceMultiplier": 3.0,
+      "ItemsToSell": 0,
+      "MinPricePerItem": 0,
+      "MaxPricePerItem": 0,
+      "ExcludedItems": []
+    },
+    "CreatureMerchant": {
+      "MarketDisabled": false,
+      "RestockOnSale": true,
+      "PriceMultiplier": 3.0,
+      "ItemsToSell": 5,
+      "MinPricePerItem": 0,
+      "MaxPricePerItem": 0,
+      "ExcludedDinos": [],
+      "MinDinoLevelMulti": 0,
+      "MaxDinoLevelMulti": 0
+    },
+    "SaddleMerchant": {
+      "MarketDisabled": false,
+      "RestockOnSale": true,
+      "PriceMultiplier": 3.0,
+      "ItemsToSell": 0,
+      "MinPricePerItem": 0,
+      "MaxPricePerItem": 0,
+      "ExcludedItems": []
+    },
+    "GlobalTimeForScan": 30.0
+  }
+}
