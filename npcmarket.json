@@ -19,7 +19,7 @@
       "ExcludedItems": []
     },
     "CreatureMerchant": {
-      "MarketDisabled": false,
+      "MarketDisabled": true,
       "RestockOnSale": true,
       "PriceMultiplier": 3.0,
       "ItemsToSell": 7,
