@@ -4,7 +4,7 @@
       "MarketDisabled": false,
       "RestockOnSale": true,
       "PriceMultiplier": 3.0,
-      "ItemsToSell": 0,
+      "ItemsToSell": 5,
       "MinPricePerItem": 0,
       "MaxPricePerItem": 0,
       "ExcludedItems": []
@@ -13,7 +13,7 @@
       "MarketDisabled": false,
       "RestockOnSale": true,
       "PriceMultiplier": 3.0,
-      "ItemsToSell": 0,
+      "ItemsToSell": 5,
       "MinPricePerItem": 0,
       "MaxPricePerItem": 0,
       "ExcludedItems": []
@@ -22,7 +22,7 @@
       "MarketDisabled": false,
       "RestockOnSale": true,
       "PriceMultiplier": 3.0,
-      "ItemsToSell": 5,
+      "ItemsToSell": 7,
       "MinPricePerItem": 0,
       "MaxPricePerItem": 0,
       "ExcludedDinos": [],
@@ -33,7 +33,7 @@
       "MarketDisabled": false,
       "RestockOnSale": true,
       "PriceMultiplier": 3.0,
-      "ItemsToSell": 0,
+      "ItemsToSell": 5,
       "MinPricePerItem": 0,
       "MaxPricePerItem": 0,
       "ExcludedItems": []
