@@ -27,7 +27,7 @@
       "MaxPricePerItem": 0,
       "ExcludedDinos": [],
       "MinDinoLevelMulti": 0.999,
-      "MaxDinoLevelMulti": 0
+      "MaxDinoLevelMulti": 1
     },
     "SaddleMerchant": {
       "MarketDisabled": false,
